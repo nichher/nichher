@@ -4,7 +4,7 @@ I'm a test engineer. In my spare time I look for planets, and check other people
 
 ## Planets
 
-- **[Kepler, searched again](https://github.com/nichher/kepler-searched-again)**: a new search of NASA's Kepler data. So far it has seven [planet candidates](https://github.com/nichher/kepler-searched-again/tree/main/planet-candidates), each with its odds of being false.
+- **[Kepler, searched again](https://github.com/nichher/kepler-searched-again)**: a new search of NASA's Kepler data. So far it has seven [planet candidates](https://github.com/nichher/kepler-searched-again/tree/main/planet-candidates), each with its odds of being false. [How the search works, and how far to trust it](https://github.com/nichher/kepler-searched-again/blob/main/papers/methods/kepler_search_methods.pdf) (PDF, 5 pages).
 - **[EPIC 249707254](https://github.com/nichher/k2-epic-249707254)**: a possible planet 2.7 times the size of Earth. A candidate, not a confirmed planet.
 - **[Kepler-74 b](https://github.com/nichher/kepler-searched-again/tree/main/timing/kepler-74b)**: a known planet whose transits are running early.
 - **[19 Kepler candidates that probably aren't planets](https://github.com/nichher/koi-gaia-dr4)**: their stars turn out to be pairs, and a planet should not last where these would orbit.
